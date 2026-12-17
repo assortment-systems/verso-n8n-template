@@ -9,7 +9,7 @@
         "responseMode": "responseNode",
         "options": {}
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000001",
+      "id": "e3e86d50-0d6d-4d52-b3b1-247d15d0f3b0",
       "name": "Verso delivery",
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2,
@@ -20,7 +20,7 @@
         "assignments": {
           "assignments": [
             {
-              "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000301",
+              "id": "2e920b09-63b9-43dd-8d9a-30e2e5d5f2f3",
               "name": "target_base_url",
               "value": "https://target.example.com",
               "type": "string"
@@ -30,7 +30,7 @@
         "includeOtherFields": true,
         "options": {}
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000009",
+      "id": "402127c5-148c-4ef6-8613-d13990592d74",
       "name": "Target address",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
@@ -48,7 +48,7 @@
           "timeout": 10000
         }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000002",
+      "id": "e6475d41-a8d1-4324-9af9-1500b5cd698a",
       "name": "Look up",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -69,13 +69,13 @@
                 },
                 "conditions": [
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000101",
+                    "id": "14dac7fc-1166-4127-a8f7-047c17e65451",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 200,
                     "operator": { "type": "number", "operation": "gte" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000102",
+                    "id": "348b76d6-39d1-4458-878e-15b4bf16d8ae",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 300,
                     "operator": { "type": "number", "operation": "lt" }
@@ -96,19 +96,19 @@
                 },
                 "conditions": [
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000103",
+                    "id": "a0cc90dc-f5a7-47d2-aaff-b80349449066",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 408,
                     "operator": { "type": "number", "operation": "equals" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000104",
+                    "id": "eb13f9bd-5053-4bd1-b4d3-b77d67a90e8b",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 429,
                     "operator": { "type": "number", "operation": "equals" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000105",
+                    "id": "d96edc5b-5464-419e-9b75-ab186fc474df",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 500,
                     "operator": { "type": "number", "operation": "gte" }
@@ -129,13 +129,13 @@
                 },
                 "conditions": [
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000106",
+                    "id": "fb3a1ede-93b6-4331-a7e0-34cfb7f86ac8",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 400,
                     "operator": { "type": "number", "operation": "gte" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000107",
+                    "id": "2f367860-8f9e-4680-8258-3a591f0f2e6a",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 500,
                     "operator": { "type": "number", "operation": "lt" }
@@ -150,7 +150,7 @@
         },
         "options": { "fallbackOutput": "extra" }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000003",
+      "id": "826b4858-daa0-41de-9a63-1a889a2bb242",
       "name": "Lookup answer",
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.2,
@@ -181,7 +181,7 @@
           "timeout": 10000
         }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000004",
+      "id": "17656d9e-4b89-4f95-a658-273b74c08923",
       "name": "Create",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
@@ -202,13 +202,13 @@
                 },
                 "conditions": [
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000201",
+                    "id": "c277e6a2-2cae-4e44-9c74-15486e7eb28f",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 200,
                     "operator": { "type": "number", "operation": "gte" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000202",
+                    "id": "7e7307a2-0f17-4d04-9d57-fd15daef28ab",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 300,
                     "operator": { "type": "number", "operation": "lt" }
@@ -229,19 +229,19 @@
                 },
                 "conditions": [
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000203",
+                    "id": "8608884a-c2be-4ba1-a56c-30ff4810e5a9",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 408,
                     "operator": { "type": "number", "operation": "equals" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000204",
+                    "id": "b98fa1a9-5b44-4d32-bd74-da61dcc1ec08",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 429,
                     "operator": { "type": "number", "operation": "equals" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000205",
+                    "id": "6a8e4bcf-9397-45ea-9edd-0aff3c2e82b2",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 500,
                     "operator": { "type": "number", "operation": "gte" }
@@ -262,13 +262,13 @@
                 },
                 "conditions": [
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000206",
+                    "id": "fe23b468-d15f-4958-b293-c0bca38d1f48",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 400,
                     "operator": { "type": "number", "operation": "gte" }
                   },
                   {
-                    "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000207",
+                    "id": "0b2f9a7b-5a1f-4293-89df-0f1a9b23ac5b",
                     "leftValue": "={{ $json.statusCode }}",
                     "rightValue": 500,
                     "operator": { "type": "number", "operation": "lt" }
@@ -283,7 +283,7 @@
         },
         "options": { "fallbackOutput": "extra" }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000005",
+      "id": "ed15937d-02bd-473e-ab23-42381068913d",
       "name": "Create answer",
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.2,
@@ -295,7 +295,7 @@
         "responseBody": "={{ JSON.stringify({ created: true }) }}",
         "options": { "responseCode": 201 }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000006",
+      "id": "daa0cce4-455a-4573-9c86-a073ce275186",
       "name": "Created",
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.1,
@@ -307,7 +307,7 @@
         "responseBody": "={{ JSON.stringify({ refused: true, target_status: $json.statusCode }) }}",
         "options": { "responseCode": 422 }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000007",
+      "id": "a20572a0-3e1f-42dd-b0e0-4d8dbfe28540",
       "name": "Refused",
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.1,
@@ -319,7 +319,7 @@
         "responseBody": "={{ JSON.stringify({ try_again: true }) }}",
         "options": { "responseCode": 503 }
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000008",
+      "id": "85b5120d-936d-43f6-baca-fd8d9dc79d0e",
       "name": "Try again",
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.1,
@@ -332,7 +332,7 @@
         "height": 860,
         "color": 1
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000010",
+      "id": "a6cb5596-13d5-4655-96b1-52ad23d32a36",
       "name": "Overview",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
@@ -345,7 +345,7 @@
         "height": 320,
         "color": 7
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000011",
+      "id": "8e989186-6d7b-4cf8-bdca-53fece6e9b03",
       "name": "Note: receive the order",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
@@ -358,7 +358,7 @@
         "height": 320,
         "color": 7
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000012",
+      "id": "8177ebde-a4a8-49ce-914e-2ddf8204b126",
       "name": "Note: check the article",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
@@ -371,7 +371,7 @@
         "height": 320,
         "color": 7
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000013",
+      "id": "ac9b7eae-94eb-4488-b507-b31039299664",
       "name": "Note: create the order",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
@@ -384,7 +384,7 @@
         "height": 680,
         "color": 7
       },
-      "id": "5f0c2a1e-7b3d-4c8a-9e10-000000000014",
+      "id": "f81ce7d6-c5d9-49d9-8538-deee8d3c5ca1",
       "name": "Note: answer Verso",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,

@@ -12,7 +12,7 @@ Verso reads the PDF purchase orders your customers send by email or upload, ties
 ## What you need
 
 - A Verso account, with a connector whose endpoint is this workflow's webhook. Start at https://versopage.com.
-- An n8n instance, cloud or self-hosted. The workflow uses only n8n's core nodes, at node versions n8n 3.6.5 ships.
+- An n8n instance, cloud or self-hosted. The workflow uses only n8n's core nodes, at node versions n8n 2.49.9 ships.
 - Your system's HTTP API: a way to look up an article, a way to create an order, and a credential n8n can send in a header.
 
 ## How to set it up
